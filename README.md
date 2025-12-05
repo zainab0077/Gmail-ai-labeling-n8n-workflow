@@ -26,5 +26,3 @@ This repository contains an `n8n` workflow that automatically creates Gmail labe
 3. Add your OpenAI (or other AI provider) API key.
 4. Run the workflow and enjoy auto-labeling!
 
-## My YouTube Channel
-https://www.youtube.com/@AgentZee-v2l/featured
